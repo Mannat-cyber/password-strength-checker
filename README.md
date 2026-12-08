@@ -45,6 +45,7 @@ py password_checker.py
 5. Enter a test password to check its strength.
 
 ## 📸 Sample Output
+![Password Checker Output](strong-password.png.png)
 
 ```text
 Enter your password: hello123
